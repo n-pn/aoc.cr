@@ -23,5 +23,5 @@ def solve(btns, steps = Int32::MAX, limit = Int32::MAX)
   seen.sum
 end
 
-btns = parse(File.read("#{__DIR__}/input.txt").strip)
+btns = parse(File.read("#{__DIR__}/input.txt"))
 puts solve(btns, steps: 3), solve(btns, limit: 10_000)
