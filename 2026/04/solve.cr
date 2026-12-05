@@ -1,4 +1,3 @@
-input = File.read("#{__DIR__}/input.txt").strip.lines
 
 def shortest_match(s : String)
   (1..s.size).find! do |len|
@@ -9,5 +8,6 @@ def shortest_match(s : String)
   end
 end
 
+input = File.read("#{__DIR__}/input.txt").strip.lines
 puts input.sum { |x| shortest_match(x) }
 puts shortest_match(input.join)

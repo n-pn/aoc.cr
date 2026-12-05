@@ -1,5 +1,5 @@
 pts = Set({Int32, Int32}).new
-File.read_lines("#{__DIR__}/input.txt").each_with_index do |line, r|
+File.each_line_with_index("#{__DIR__}/input.txt") do |line, r|
   line.each_char_with_index { |ch, c| pts << {r, c} if ch == '#' }
 end
 
